@@ -1,1 +1,1 @@
-# ### Welcome to the Entrepreneurism-Ethic-Group-1-wiki!
+### Welcome to the Entrepreneurism-Ethic-Group-1-wiki!
