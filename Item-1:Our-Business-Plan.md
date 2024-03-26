@@ -2,7 +2,7 @@
 
 
 ***
-
+![](https://github.com/jellaharshith/CS230/blob/main/Images/Logo.png)
 
 ***
 ## Long-Term Vision Statement
