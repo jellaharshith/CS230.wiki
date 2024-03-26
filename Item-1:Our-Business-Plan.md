@@ -32,6 +32,9 @@ Aditi Singh is a student at California State University, East Bay currently majo
 Suptha Vasisht is a student at California State University East Bay, currently pursuing a degree in Computer Science. Her love for technology has made her show keen interest in this startup company "RoboSecureID". She is a very focused and a hard working girl who makes sure that her dreams become her reality. She has very good skills in python and her love for problem - solving and coding has made her play a very important role in contributing to the company's vision and aim. She has very good communication skills and loves helping others around her.
 ![](https://github.com/jellaharshith/CS230/blob/main/Images/suptha.jpeg)
 
+### Harshith Jella
+Harshit Jella is currently pursuing his bachelor's degree in Computer Science at California State University East Bay. As He advances in his academic journey, he has a keen interest in Security in technology and finds practical application at RoboSecurID. Through his involvement, Harshith assists in developing security issues and finding bugs in software or in robots. He has very good critical thinking skills, and his cybersecurity skills played a very important role in contributing to the company's vision and aim. 
+![](https://github.com/jellaharshith/CS230/blob/main/Images/Harshith.jpg)
 ***
 
 ## Strategy
