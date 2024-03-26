@@ -1,4 +1,4 @@
-# Company Name:
+![](https://github.com/jellaharshith/CS230/blob/cd7c6b605ad00f2430a761094bc5f1a0faa61806/Images/FullSizeRender.HEIC)# Company Name:
 RoboSecurID
 
 ***
