@@ -35,6 +35,10 @@ Suptha Vasisht is a student at California State University East Bay, currently p
 ### Harshith Jella
 Harshit Jella is currently pursuing his bachelor's degree in Computer Science at California State University East Bay. As He advances in his academic journey, he has a keen interest in Security in technology and finds practical application at RoboSecurID. Through his involvement, Harshith assists in developing security issues and finding bugs in software or in robots. He has very good critical thinking skills, and his cybersecurity skills played a very important role in contributing to the company's vision and aim. 
 ![](https://github.com/jellaharshith/CS230/blob/main/Images/Harshith.jpg)
+
+### Elias Nayib
+Elias Nayib is a dedicated Computer Science student and CSU East Bay. Known for his passion for technology and innovation, with a keen interest in AI and Cyber Security. Elias is committed to pushing the boundaries of what’s possible. His goal is to be a proficient software engineer, and to develop cutting edge solutions to complex problems. Elias aims to leverage his skills to create meaningful applications that contribute to better society. He strives to make a lasting impact on the field of Computer Science. 
+![](https://github.com/jellaharshith/CS230/blob/main/Images/IMG_4393_Original.jpeg)
 ***
 
 ## Strategy
