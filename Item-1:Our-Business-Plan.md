@@ -12,13 +12,13 @@ At RoboSecurelD we are driven by responsibility and a commitment to excellence. 
 
 ## External Opportunites
 * ### Co-Marketing Partnerships
-RobosecurID plans to collaborate with other leading cutting-edge robotics companies, such as Andurli Industries, Intuitive, inVia Robotics, and  ANYbotics. These collaborations aim to enhance product visibility and integration capabilities with other home products, offering users a more seamless experience. 
+RobosecureID plans to collaborate with other leading cutting-edge robotics companies, such as Andurli Industries, Intuitive, inVia Robotics, and  ANYbotics. These collaborations aim to enhance product visibility and integration capabilities with other home products, offering users a more seamless experience. 
 * ### Funding Mechanisms
-This project’s financial stability will be bolstered through a combination of large amounts of bank loans and funds sourced from co-marketing collaborations. This variety of funding approaches ensures sustained growth and development of the RobosecurID
+This project’s financial stability will be bolstered through a combination of large amounts of bank loans and funds sourced from co-marketing collaborations. This variety of funding approaches ensures sustained growth and development of the RobosecureID
 * ### Co-Development Opportunites
-RobosecurID is actively exploring co-development opportunities with various IT  security companies and robotics companies. These include CrowdStrike and Cisco because of their current security software, and inVia Robotics because of their next generation of robotics with automation solution features. 
+RobosecureID is actively exploring co-development opportunities with various IT  security companies and robotics companies. These include CrowdStrike and Cisco because of their current security software, and inVia Robotics because of their next generation of robotics with automation solution features. 
 * ### Industry Conferences and Events
-RobosecurID’s presence is coming to key industry events in the Bay Area, such as Robot Block Party in San Leandro and Robo Business in Santa Clara. These events provide the necessary platforms for showcasing advancements, networking with industry leaders, and exploring new market opportunities.
+RobosecureID’s presence is coming to key industry events in the Bay Area, such as Robot Block Party in San Leandro and Robo Business in Santa Clara. These events provide the necessary platforms for showcasing advancements, networking with industry leaders, and exploring new market opportunities.
 
 
 ***
