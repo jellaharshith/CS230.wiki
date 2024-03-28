@@ -1,8 +1,6 @@
-# Company Name: RoboSecurID
+# Company Name: RobosecurID
+![](https://github.com/jellaharshith/CS230/blob/main/Images/Logo2.png)
 
-
-
-![](https://github.com/jellaharshith/CS230/blob/main/Images/Logo.png)
 
 ***
 ## Long-Term Vision Statement
