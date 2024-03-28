@@ -1,12 +1,12 @@
 # Company Name: RoboSecurID
 
 
-***
+
 ![](https://github.com/jellaharshith/CS230/blob/main/Images/Logo.png)
 
 ***
 ## Long-Term Vision Statement
-
+RoboSecureID envisions a future where government interactions are seamlessly integrated with cutting-edge robotics, setting new global standards for efficiency, security, and user satisfaction in public services. Originating from a blend of academic curiosity, professional insights, and a clear need for improved data handling, our goal is to revolutionize SSN processing and beyond. We are committed to harnessing innovative technology to ensure privacy, streamline bureaucratic procedures, and enhance the overall experience for individuals. Our journey is guided by fundamental questions about the impact of our innovations, the continuous improvement of our technologies, and our passion for redefining public service delivery. Through RoboSecureID, we aim to transform the interface between the government and the public into a model of efficiency and security, paving the way for a future where technology and public service merge to create unparalleled value and trust.
 
 ***
 ## Our Inspiration
@@ -14,10 +14,14 @@
 
 ## External Opportunites
 * ### Co-Marketing Partnerships
+RobosecurID plans to collaborate with other leading cutting-edge robotics companies, such as Andurli Industries, Intuitive, inVia Robotics, and  ANYbotics. These collaborations aim to enhance product visibility and integration capabilities with other home products, offering users a more seamless experience. 
 * ### Funding Mechanisms
+This project’s financial stability will be bolstered through a combination of large amounts of bank loans and funds sourced from co-marketing collaborations. This variety of funding approaches ensures sustained growth and development of the RobosecurID
 * ### Co-Development Opportunites
+RobosecurID is actively exploring co-development opportunities with various IT  security companies and robotics companies. These include CrowdStrike and Cisco because of their current security software, and inVia Robotics because of their next generation of robotics with automation solution features. 
 * ### Industry Conferences and Events
-* ### Promotional Strategies
+RobosecurID’s presence is coming to key industry events in the Bay Area, such as Robot Block Party in San Leandro and Robo Business in Santa Clara. These events provide the necessary platforms for showcasing advancements, networking with industry leaders, and exploring new market opportunities.
+
 
 ***
 ## Teams
@@ -41,4 +45,4 @@ Elias Nayib is a dedicated Computer Science student and CSU East Bay. Known for 
 ***
 
 ## Strategy
-
+The objectives and key results (OKRs) of our project are designed to have ambitious goals in the future. We at RoboSecureID aim to provide the most privacy so that the data of individuals does not get leaked our customers are at peace, and the future of our customers is in safe hands. At the end of the day, we aspire to be recognized as one of the leading companies in the future and provide the best service possible for our customers.
