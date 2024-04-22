@@ -16,10 +16,16 @@ RobosecureID plans to collaborate with other leading cutting-edge robotics compa
 * ### Funding Mechanisms
 This project’s financial stability will be bolstered through a combination of large amounts of bank loans and funds sourced from co-marketing collaborations. This variety of funding approaches ensures sustained growth and development of the RobosecureID
 * ### Co-Development Opportunites
-RobosecureID is actively exploring co-development opportunities with various IT  security companies and robotics companies. These include CrowdStrike and Cisco because of their current security software, and inVia Robotics because of their next generation of robotics with automation solution features. 
+RobosecureID is actively exploring co-development opportunities with various IT  security companies and robotics companies. These include CrowdStrike and Cisco because of their current security software and inVia Robotics because of their next generation of robotics with automation solution features. 
 * ### Industry Conferences and Events
 RobosecureID’s presence is coming to key industry events in the Bay Area, such as Robot Block Party in San Leandro and Robo Business in Santa Clara. These events provide the necessary platforms for showcasing advancements, networking with industry leaders, and exploring new market opportunities.
 
+***
+# Strategy with Ethical Impacts and Ethical Safeguards 
+objective: Develop and launch a chatbot system to streamline Social Security Number (SSN) office operations
+
+Key Result 1: Complete chatbot development and testing within the first year.
+Metric: Number of development milestones achieved quarterly.
 
 ***
 ## Teams
@@ -42,5 +48,4 @@ Elias Nayib is a dedicated Computer Science student and CSU East Bay. Known for 
 ![](https://github.com/jellaharshith/CS230/blob/main/Images/IMG_4393_Original.jpeg)
 ***
 
-## Strategy
-The objectives and key results (OKRs) of our project are designed to have ambitious goals in the future. We at RoboSecureID aim to provide the most privacy so that the data of individuals does not get leaked our customers are at peace, and the future of our customers is in safe hands. At the end of the day, we aspire to be recognized as one of the leading companies in the future and provide the best service possible for our customers.
+
