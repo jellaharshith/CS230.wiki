@@ -21,9 +21,69 @@ RobosecureID is actively exploring co-development opportunities with various IT 
 RobosecureID’s presence is coming to key industry events in the Bay Area, such as Robot Block Party in San Leandro and Robo Business in Santa Clara. These events provide the necessary platforms for showcasing advancements, networking with industry leaders, and exploring new market opportunities.
 
 ***
+# Strategy with Ethical Impact and Ethical Safeguards 
+### `C.1 OKR#1`: Develop a customer-friendly chatbot to manage 80% of common Social Security office inquiries by the end of Year 1.
+
+### `C.2 Metrics`: 
+  * Achieve a 95% accuracy rate for chatbot responses, measured by assessing response accuracy through random sampling and manual review.
+
+  * Reduce average customer waiting time by 50%, measured by comparing pre-chatbot and post-chatbot times.
+
+  * Attain an 85% customer satisfaction score in chatbot interactions, measured by a standardized survey on a 0-100 scale.
+
+### `C.3 Ethical Issue`: 
+   * The chatbot's training data could contain biases, leading to inappropriate or incorrect responses.
+      
+   * Privacy concerns due to increased data collection during interactions.
+
+   * Customer dissatisfaction due to a lack of human interaction, potentially eroding trust in the system.
+
+### `C.4 Ethical Safeguard`: 
+  * To minimize bias, train the chatbot with diverse datasets and conduct regular audits for bias detection and correction.
+
+  * Ensure customer privacy with strong data protection measures, such as anonymization and encryption.
+
+  *  Provide mechanisms for customer feedback and human-assisted support to address customer concerns, fostering satisfaction and trust.
 
 
+### `C.1 OKR#2 `: Enhance Data Security and user privacy in SSN processing systems by Q4 2024
 
+### `C.2 Metrics`:
+
+  * Percentage of security audit recommendations implemented within the specified timeframe
+
+  * 90% resolution rate for identified vulnerabilities within one month of discovery 
+
+### `C.3 Ethical Issues`:
+
+  * Bias in Authentication Systems, there is a potential for bias in multi-factor authentication systems, especially if biometric is used. These systems could inadvertenly discrimintae against certain groups if not properly calibrated or if they fail to account for variability in user interaction due to physical or technological limitations. 
+
+  * Enhanced security features might lead to over-collection of personal data under the guise of security, potentially leading to surveillance concerns.
+
+### `C.4 Ethical Safeguards`:
+
+   * Adhere strictly to data minimization principles, collecting only what is necessary to process SSNs and ensuring that all data collection is transparent and consensually based.
+
+   * Provide users with clear, accessible information about what data is collected, how it is used, and who it is shared with. Implement user-friendly controls for privacy settings to enhance trust and user satisfaction.
+
+   * Establish an independent ethics committee to regularly review the practices and technologies used in SSN processing.
+
+
+### `C.1 OKR#3: Revolutionize SSN processing and redefine public service delivery.`
+
+The objective is to revolutionize the Social Security Number (SSN) processing system and set a new standard for public service delivery. This will be achieved by leveraging RoboSecureID technology and innovative partnerships to drive efficiency and improve customer experiences.
+
+### `C.2 Metrics:`
+
+To measure success, the first metric will be a 30% reduction in SSN processing times, comparing the average times before and after the implementation of RoboSecureID technology. Financial stability will be assessed by securing $1 million in funding through a combination of bank loans and co-marketing collaborations within the next quarter. Another metric involves establishing partnerships with at least three leading robotics companies within six months, with signed collaboration agreements confirming these partnerships.
+
+### `C.3 Ethical Issue:`
+
+Automation can lead to job displacement, causing concerns about its impact on the workforce. Additionally, privacy concerns may arise due to increased data collection and handling in co-marketing collaborations. This could potentially jeopardize customer information security. Furthermore, there's a risk that partnerships with leading robotics companies could create unequal benefits, favoring larger companies and disadvantaged small businesses.
+
+### `C.4 Ethical Safeguard:`
+
+To address these ethical issues, the company will implement retraining programs to support workers who might be displaced due to automation, providing them with new skills and opportunities. Privacy concerns will be mitigated by adopting secure data handling practices, including encryption and anonymization, to ensure customer data is protected. To address the risk of unequal benefits, partnership agreements will be designed to be equitable, providing clear advantages to all parties involved, including smaller companies
 
 
 
