@@ -22,10 +22,20 @@ RobosecureID’s presence is coming to key industry events in the Bay Area, such
 
 ***
 # Strategy with Ethical Impacts and Ethical Safeguards 
-objective: Develop and launch a chatbot system to streamline Social Security Number (SSN) office operations
+
+# C:1 (OKR'S)
+
+### OKR 1
+
+Objective: Develop and launch a chatbot system to streamline Social Security Number (SSN) office operations.
 
 Key Result 1: Complete chatbot development and testing within the first year.
-Metric: Number of development milestones achieved quarterly.
+
+Key Result 2: Achieve a 50% reduction in average customer wait times within two years.
+
+Key Result 3: Implement stringent data security measures to prevent breaches by the end of year three.
+
+
 
 ***
 ## Teams
