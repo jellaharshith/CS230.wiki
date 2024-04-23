@@ -21,19 +21,9 @@ RobosecureID is actively exploring co-development opportunities with various IT 
 RobosecureID’s presence is coming to key industry events in the Bay Area, such as Robot Block Party in San Leandro and Robo Business in Santa Clara. These events provide the necessary platforms for showcasing advancements, networking with industry leaders, and exploring new market opportunities.
 
 ***
-# Strategy with Ethical Impacts and Ethical Safeguards 
 
-# C:1 (OKR'S)
 
-### OKR 1
 
-Objective: Develop and launch a chatbot system to streamline Social Security Number (SSN) office operations.
-
-Key Result 1: Complete chatbot development and testing within the first year.
-
-Key Result 2: Achieve a 50% reduction in average customer wait times within two years.
-
-Key Result 3: Implement stringent data security measures to prevent breaches by the end of year three.
 
 
 
