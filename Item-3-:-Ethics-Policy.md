@@ -1,11 +1,10 @@
 # CORE ITEMS 
 
-Data Privacy and Protection
-Meaning: This policy ensures the secure handling of SSNs and personal information.
-Implementing strong encryption for data storage and transmission
-Limiting data access to authorized personnel or bots
-Utilizing multi-factor authentication to enhance security
-Conducting regular audits to detect unauthorized access
+### Data Privacy and Protection
+     ### Meaning: This policy ensures the secure handling of SSNs and personal information.
+     ### Implementing strong encryption for data storage and transmission
+     ### Limiting data access to authorized personnel or bots
+
 Compliance with Regulations
 Meaning: This policy ensures adherence to all relevant laws and regulations concerning SSNs.
 Maintaining compliance with federal, state, and local laws
