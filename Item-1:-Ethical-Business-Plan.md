@@ -1,5 +1,5 @@
 # A. Company Name: RobosecureID
-![](Images/Logo2.png)
+![]((https://github.com/jellaharshith/CS230/blob/main/Images/Logo2.png))
 
 ***
 # B. Long–Term Vision Statement
@@ -14,8 +14,8 @@
   The purpose of our company is to improve the SSN application process, making it more efficient, secure, and user-friendly. We value privacy, efficiency, and user satisfaction, striving to create a system that protects personal information while reducing wait times. Our mission is to create a safe and reliable environment for people to manage their SSN-related tasks without compromising their privacy.
 
 4. **Key Questions:**
-   - How can we ensure user privacy while streamlining SSN processes? – Our primary focus is on implementing robust encryption and security protocols to protect personal information, while also designing a system that minimizes unnecessary delays and improves customer experience.
-   - What problem do we aim to solve? – We aim to reduce inefficiencies and privacy risks in the SSN application process by using advanced technology. Our solution addresses common issues like lengthy wait times and potential data breaches, creating a more secure and user-friendly experience.
+   - **How can we ensure user privacy while streamlining SSN processes? – Our primary focus is on implementing robust encryption and security protocols to protect personal information, while also designing a system that minimizes unnecessary delays and improves customer experience.
+   - **What problem do we aim to solve? – We aim to reduce inefficiencies and privacy risks in the SSN application process by using advanced technology. Our solution addresses common issues like lengthy wait times and potential data breaches, creating a more secure and user-friendly experience.
 
 
 ***
