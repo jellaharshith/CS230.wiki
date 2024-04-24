@@ -22,28 +22,15 @@ RobosecureID’s presence is coming to key industry events in the Bay Area, such
 
 ***
 # C. Strategy with Ethical Impact and Ethical Safeguards 
-### `C.1 OKR#1`: Develop a customer-friendly chatbot to manage 80% of common Social Security office inquiries by the end of Year 1.
+### C.1 OKR: Develop a Customer-Friendly Chatbot to Manage 80% of Common Social Security Office Inquiries by the End of Year 1.
+The objective is to create a chatbot system capable of addressing 80% of common Social Security office inquiries within one year. This chatbot aims to streamline processes, reduce customer wait times, and enhance overall service quality through automation and machine learning.
+### C.2 Metrics:
+The chatbot's success will be measured by several key metrics. First, the goal is to achieve a 95% accuracy rate for chatbot responses, assessed through random sampling and manual review. This metric ensures that the chatbot provides reliable and accurate information to users. Second, the chatbot should reduce the average customer waiting time by 50%, a measure that will be calculated by comparing pre-chatbot and post-chatbot wait times. Third, customer satisfaction with chatbot interactions should reach at least 85%, gauged through a standardized survey on a 0-100 scale. These metrics collectively demonstrate the chatbot's effectiveness and customer impact.
+### C.3 Ethical Issue:
+Several ethical issues could arise with the implementation of a customer-facing chatbot. The training data used for the chatbot could contain inherent biases, leading to inappropriate or incorrect responses that might negatively impact certain groups. Additionally, privacy concerns emerge due to increased data collection during interactions, raising questions about customer information security. Furthermore, customers might be dissatisfied due to the lack of human interaction, potentially eroding trust in the system and reducing overall satisfaction.
+### C.4 Ethical Safeguard:
+To mitigate these ethical issues, several safeguards will be implemented. To address bias, the chatbot will be trained with diverse datasets and subjected to regular audits to detect and correct biases. Privacy concerns will be managed by applying strong data protection measures, such as anonymization and encryption, ensuring customer information remains secure. To counteract potential dissatisfaction due to reduced human interaction, mechanisms for customer feedback and human-assisted support will be established, allowing users to voice concerns and receive personalized assistance when needed. These safeguards aim to maintain a high level of customer satisfaction and trust in the chatbot system.
 
-### `C.2 Metrics`: 
-  * Achieve a 95% accuracy rate for chatbot responses, measured by assessing response accuracy through random sampling and manual review.
-
-  * Reduce average customer waiting time by 50%, measured by comparing pre-chatbot and post-chatbot times.
-
-  * Attain an 85% customer satisfaction score in chatbot interactions, measured by a standardized survey on a 0-100 scale.
-
-### `C.3 Ethical Issue`: 
-   * The chatbot's training data could contain biases, leading to inappropriate or incorrect responses.
-      
-   * Privacy concerns due to increased data collection during interactions.
-
-   * Customer dissatisfaction due to a lack of human interaction, potentially eroding trust in the system.
-
-### `C.4 Ethical Safeguard`: 
-  * To minimize bias, train the chatbot with diverse datasets and conduct regular audits for bias detection and correction.
-
-  * Ensure customer privacy with strong data protection measures, such as anonymization and encryption.
-
-  *  Provide mechanisms for customer feedback and human-assisted support to address customer concerns, fostering satisfaction and trust.
 
 
 ### `C.1 OKR#2 `: Enhance Data Security and user privacy in SSN processing systems by Q4 2024
